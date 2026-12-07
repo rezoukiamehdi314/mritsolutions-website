@@ -186,6 +186,11 @@ header.top .lang{color:#07182b}
 .foot-grid a{font-weight:600}
 .foot-bottom{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;font-size:.88rem}
 @media (max-width:780px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid{grid-template-columns:1.3fr 1fr 1fr 1fr}
+.hours li{display:flex;justify-content:space-between;gap:16px;max-width:280px}
+.hours span:last-child{color:#fff;font-weight:600;white-space:nowrap}
+@media (max-width:980px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.foot-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -339,8 +344,19 @@ header.top .lang{color:#07182b}
       <ul>
         <li>Phone: <a href="tel:+16137007186">613-700-7186</a></li>
         <li>Email: <a href="mailto:info@mritsolutions.ca">info@mritsolutions.ca</a></li>
-        <li>Hours: Monday to Friday, 8 a.m. – 5 p.m.</li>
         <li>Area: Ottawa, Gatineau &amp; surrounding areas</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Business hours</h4>
+      <ul class="hours">
+        <li><span>Monday</span><span>8:00 a.m. – 5:00 p.m.</span></li>
+        <li><span>Tuesday</span><span>8:00 a.m. – 5:00 p.m.</span></li>
+        <li><span>Wednesday</span><span>8:00 a.m. – 5:00 p.m.</span></li>
+        <li><span>Thursday</span><span>8:00 a.m. – 5:00 p.m.</span></li>
+        <li><span>Friday</span><span>8:00 a.m. – 5:00 p.m.</span></li>
+        <li><span>Saturday</span><span>Closed</span></li>
+        <li><span>Sunday</span><span>Closed</span></li>
       </ul>
     </div>
   </div>
@@ -354,7 +370,7 @@ var FR={
 'IT support for businesses in Ottawa, Gatineau and surrounding areas. Service in English and French.':'Soutien informatique pour les entreprises d’Ottawa, de Gatineau et des environs. Service en français et en anglais.',
 'Proudly Canadian owned & operated.':'Fièrement canadienne, détenue et exploitée ici.',
 'IT support for your team':'Soutien informatique pour votre équipe','Servers & backups':'Serveurs et sauvegardes','Network & Wi-Fi':'Réseau et Wi-Fi','Antivirus & security':'Antivirus et sécurité','Contact':'Contact',
-'Email:':'Courriel :','Hours: Monday to Friday, 8 a.m. – 5 p.m.':'Heures : du lundi au vendredi, de 8 h à 17 h','Area: Ottawa, Gatineau & surrounding areas':'Région : Ottawa, Gatineau et environs',
+'Email:':'Courriel :','Business hours':'Heures d’ouverture','Monday':'Lundi','Tuesday':'Mardi','Wednesday':'Mercredi','Thursday':'Jeudi','Friday':'Vendredi','Saturday':'Samedi','Sunday':'Dimanche','Closed':'Fermé','8:00 a.m. – 5:00 p.m.':'8 h – 17 h','Area: Ottawa, Gatineau & surrounding areas':'Région : Ottawa, Gatineau et environs',
 'Proudly Canadian owned & operated':'Fièrement canadienne, détenue et exploitée ici',
 'Who we help':'Qui nous aidons','Services':'Services','Remote help':'Aide à distance','Plans':'Forfaits','Contact us':'Nous joindre',
 'We take care of your IT side.':'Nous nous occupons de votre informatique.',
