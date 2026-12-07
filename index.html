@@ -176,6 +176,16 @@ header.top .lang{color:#07182b}
 #services .svc li{color:#c3d0e4;font-size:1.02rem;margin:0 0 10px;padding-left:32px}
 #services .svc li::before{left:3px;top:.4em;width:13px;height:7px;border-left:2.5px solid #3d8bff;border-bottom:2.5px solid #3d8bff}
 @media (prefers-reduced-motion:reduce){#services .svc{transition:none}}
+/* Learn more links + footer (added) */
+.more{display:inline-block;margin-top:14px;font-weight:700;color:#5fa2ff;text-decoration:none}
+.more:hover{text-decoration:underline}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+.foot-grid h4{font:700 1rem "Nunito Sans",sans-serif;color:#fff;margin:0 0 10px}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin:0 0 6px}
+.foot-grid a{font-weight:600}
+.foot-bottom{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;font-size:.88rem}
+@media (max-width:780px){.foot-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -229,12 +239,12 @@ header.top .lang{color:#07182b}
 <section id="services" class="tint"><div class="wrap">
   <h2>What we take care of</h2><span class="h2-line"></span>
   <div class="svc-grid">
-    <article class="svc"><img src="/svc-help.jpg" alt="Headset on a desk in an office" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-headset"/></svg></div><h3>Help for your team</h3></div><ul><li>Computer and laptop setup and repair</li><li>Printer and phone problems</li><li>Password and account help</li><li>Remote or on-site visits</li></ul></div></article>
-    <article class="svc"><img src="/svc-servers.jpg" alt="Rack servers" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-server"/></svg></div><h3>Servers and backups</h3></div><ul><li>Windows Server setup</li><li>File sharing and permissions</li><li>Automatic backups, tested</li><li>Updates and monitoring</li></ul></div></article>
-    <article class="svc"><img src="/svc-network.jpg" alt="Network switch with blue cables" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-switch"/></svg></div><h3>Network and Wi-Fi</h3></div><ul><li>Switch and router setup</li><li>Wi-Fi coverage fixes</li><li>Firewall and VPN</li><li>Internet outage troubleshooting</li></ul></div></article>
-    <article class="svc"><img src="/svc-m365.jpg" alt="Microsoft 365 apps" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-cloud"/></svg></div><h3>Microsoft 365</h3></div><ul><li>Email setup and migration</li><li>Teams, OneDrive, SharePoint</li><li>Users, licenses and MFA</li><li>Shared mailboxes</li></ul></div></article>
-    <article class="svc"><img src="/svc-security.jpg" alt="Security shield with padlock" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-shield"/></svg></div><h3>Antivirus and security</h3></div><ul><li>Antivirus installed and managed</li><li>Ransomware protection</li><li>Spam email filtering</li><li>Monitoring and alerts</li></ul></div></article>
-    <article class="svc"><img src="/svc-web.jpg" alt="Business website on a monitor" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-web"/></svg></div><h3>Websites</h3></div><ul><li>Modern website for your business</li><li>Your own domain and business email</li><li>Contact forms that reach your inbox</li><li>Hosting, updates and changes</li></ul></div></article>
+    <article class="svc"><img src="/svc-help.jpg" alt="Headset on a desk in an office" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-headset"/></svg></div><h3>Help for your team</h3></div><ul><li>Computer and laptop setup and repair</li><li>Printer and phone problems</li><li>Password and account help</li><li>Remote or on-site visits</li></ul><a class="more" href="it-support.html">Learn more →</a></div></article>
+    <article class="svc"><img src="/svc-servers.jpg" alt="Rack servers" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-server"/></svg></div><h3>Servers and backups</h3></div><ul><li>Windows Server setup</li><li>File sharing and permissions</li><li>Automatic backups, tested</li><li>Updates and monitoring</li></ul><a class="more" href="server-backup-support.html">Learn more →</a></div></article>
+    <article class="svc"><img src="/svc-network.jpg" alt="Network switch with blue cables" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-switch"/></svg></div><h3>Network and Wi-Fi</h3></div><ul><li>Switch and router setup</li><li>Wi-Fi coverage fixes</li><li>Firewall and VPN</li><li>Internet outage troubleshooting</li></ul><a class="more" href="network-wifi-support.html">Learn more →</a></div></article>
+    <article class="svc"><img src="/svc-m365.jpg" alt="Microsoft 365 apps" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-cloud"/></svg></div><h3>Microsoft 365</h3></div><ul><li>Email setup and migration</li><li>Teams, OneDrive, SharePoint</li><li>Users, licenses and MFA</li><li>Shared mailboxes</li></ul><a class="more" href="microsoft-365-support.html">Learn more →</a></div></article>
+    <article class="svc"><img src="/svc-security.jpg" alt="Security shield with padlock" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-shield"/></svg></div><h3>Antivirus and security</h3></div><ul><li>Antivirus installed and managed</li><li>Ransomware protection</li><li>Spam email filtering</li><li>Monitoring and alerts</li></ul><a class="more" href="cybersecurity.html">Learn more →</a></div></article>
+    <article class="svc"><img src="/svc-web.jpg" alt="Business website on a monitor" loading="lazy" width="900" height="360"><div class="svc-body"><div class="svc-head"><div class="ico"><svg class="i"><use href="#i-web"/></svg></div><h3>Websites</h3></div><ul><li>Modern website for your business</li><li>Your own domain and business email</li><li>Contact forms that reach your inbox</li><li>Hosting, updates and changes</li></ul><a class="more" href="websites.html">Learn more →</a></div></article>
   </div>
 </div></section>
 
@@ -306,11 +316,45 @@ header.top .lang{color:#07182b}
   </form>
 </div></section>
 
-<footer><div class="wrap">© 2026 MR IT Solutions. All rights reserved.<br>Phone: <a href="tel:+16137007186">613-700-7186</a> · Email: <a href="mailto:info@mritsolutions.ca">info@mritsolutions.ca</a></div></footer>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <h4>MR IT Solutions</h4>
+      <p>IT support for businesses in Ottawa, Gatineau and surrounding areas. Service in English and French.</p>
+      <p>Proudly Canadian owned &amp; operated.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="it-support.html">IT support for your team</a></li>
+        <li><a href="server-backup-support.html">Servers &amp; backups</a></li>
+        <li><a href="network-wifi-support.html">Network &amp; Wi-Fi</a></li>
+        <li><a href="microsoft-365-support.html">Microsoft 365</a></li>
+        <li><a href="cybersecurity.html">Antivirus &amp; security</a></li>
+        <li><a href="websites.html">Websites</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>Phone: <a href="tel:+16137007186">613-700-7186</a></li>
+        <li>Email: <a href="mailto:info@mritsolutions.ca">info@mritsolutions.ca</a></li>
+        <li>Hours: Monday to Friday, 8 a.m. – 5 p.m.</li>
+        <li>Area: Ottawa, Gatineau &amp; surrounding areas</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 MR IT Solutions. All rights reserved.</div>
+</div></footer>
 
 <script>
 (function(){
 var FR={
+'Learn more →':'En savoir plus →',
+'IT support for businesses in Ottawa, Gatineau and surrounding areas. Service in English and French.':'Soutien informatique pour les entreprises d’Ottawa, de Gatineau et des environs. Service en français et en anglais.',
+'Proudly Canadian owned & operated.':'Fièrement canadienne, détenue et exploitée ici.',
+'IT support for your team':'Soutien informatique pour votre équipe','Servers & backups':'Serveurs et sauvegardes','Network & Wi-Fi':'Réseau et Wi-Fi','Antivirus & security':'Antivirus et sécurité','Contact':'Contact',
+'Email:':'Courriel :','Hours: Monday to Friday, 8 a.m. – 5 p.m.':'Heures : du lundi au vendredi, de 8 h à 17 h','Area: Ottawa, Gatineau & surrounding areas':'Région : Ottawa, Gatineau et environs',
 'Proudly Canadian owned & operated':'Fièrement canadienne, détenue et exploitée ici',
 'Who we help':'Qui nous aidons','Services':'Services','Remote help':'Aide à distance','Plans':'Forfaits','Contact us':'Nous joindre',
 'We take care of your IT side.':'Nous nous occupons de votre informatique.',
